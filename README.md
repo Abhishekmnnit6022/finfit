@@ -28,6 +28,14 @@ FinFit is a modern, privacy-focused personal finance tracking and budgeting appl
 
 ---
 
+## App Walkthrough
+
+A quick walkthrough of FinFit in action — covering receipt OCR, smart budgeting, AI insights, encrypted offline sync, UPI payments, and exports.
+
+https://github.com/user-attachments/assets/c34672f7-5869-4fea-a8b4-1566db033c86
+
+---
+
 ## Key Capabilities
 
 - **Local-First Architecture and Privacy**: All financial records, accounts, and budgets are stored securely on-device using SQLite and AsyncStorage, ensuring complete user privacy, zero mandatory external server dependencies, and full offline usability.
